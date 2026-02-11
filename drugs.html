@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Drugs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="overlay"></div>
+
+      <h2>Menzbek Pharmacy</h2>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="drugs.html">Drugs</a>
+    </div>
+
+    <div class="main">
+      <h1>Add Drug</h1>
+
+      <form class="form">
+        <input type="text" placeholder="Drug Name" required />
+        <input type="text" placeholder="Category" />
+        <input type="number" placeholder="Price" />
+        <input type="number" placeholder="Quantity in Stock" />
+        <label for="manufacturingDate">Manufacturing Date</label>
+        <input type="date" id="manufacturingDate" />
+        <label for="expiryDate">Expiry Date</label>
+        <input type="date" id="expiryDate" />
+        <input type="text" placeholder="Enter Supplier's Name" required />
+        <br />
+        <button>Add Drug</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
